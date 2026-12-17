@@ -1,0 +1,14 @@
+inputSet:
+  name: Build_mowoh931_sample_1797479005697-push-trigger-input-set
+  identifier: Build_mowoh931_sample_1797479005697pushtriggerinputset
+  orgIdentifier: default
+  projectIdentifier: sample
+  pipeline:
+    identifier: Build_mowoh931_sample_1797479005697
+    properties:
+      ci:
+        codebase:
+          build:
+            type: branch
+            spec:
+              branch: <+trigger.branch>
